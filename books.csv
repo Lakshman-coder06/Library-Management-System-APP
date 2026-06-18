@@ -1,0 +1,7 @@
+book_id,title,author,category,availability_status
+B101,The Pragmatic Programmer,Andrew Hunt,Programming,Issued
+B102,Clean Code,Robert C. Martin,Programming,Available
+B103,Introduction to Algorithms,Cormen et al.,Algorithms,Available
+B104,Database System Concepts,Abraham Silberschatz,Database,Issued
+B105,Python Crash Course,Eric Matthes,Programming,Available
+
